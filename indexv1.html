@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>うごく時刻表</title>
+  <style>
+    :root {
+      --bg: #f4f6f9;
+      --card: #ffffff;
+      --text: #1e293b;
+      --sub: #64748b;
+      --accent: #0f4c81;
+      --tx-color: #d7003a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    header p {
+      font-size: 0.85rem;
+      color: var(--sub);
+    }
+    .list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .card {
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      border-radius: 12px;
+      padding: 16px 20px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      border-left: 6px solid var(--accent);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+    }
+    .card.tx { border-left-color: var(--tx-color); }
+    .card-body { flex: 1; }
+    .card-title {
+      font-size: 1.05rem;
+      font-weight: bold;
+      margin-bottom: 4px;
+    }
+    .card-meta {
+      font-size: 0.82rem;
+      color: var(--sub);
+    }
+    .arrow {
+      font-size: 1.2rem;
+      color: var(--sub);
+      margin-left: 12px;
+    }
+    footer {
+      text-align: center;
+      margin-top: 36px;
+      font-size: 0.78rem;
+      color: var(--sub);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>うごく時刻表</h1>
+      <p>路線を選択してください</p>
+    </header>
+
+    <main class="list">
+      <!-- ▼ つくばエクスプレス -->
+      <a href="TXver3.html" class="card tx">
+        <div class="card-body">
+          <div class="card-title">つくばエクスプレス（TX）</div>
+          <div class="card-meta">2026年11月時点ダイヤ ／ 2026年12月公開</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+
+      <!-- ▼ 路線を増やすときは、下のブロックのコメントを外してコピーして使えます
+      <a href="ryugasaki.html" class="card">
+        <div class="card-body">
+          <div class="card-title">関東鉄道 竜ヶ崎線</div>
+          <div class="card-meta">2026年11月時点ダイヤ ／ 2026年12月公開</div>
+        </div>
+        <div class="arrow">›</div>
+      </a>
+      -->
+    </main>
+
+    <footer>
+      dr-wave-ai
+    </footer>
+  </div>
+</body>
+</html>
